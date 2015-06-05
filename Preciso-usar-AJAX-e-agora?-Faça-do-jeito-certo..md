@@ -22,13 +22,13 @@ E como seria o nosso exemplo em javascript? Confira abaixo:
 //vamos assumir que estamos usando jQuery.
 
 $.ajax({
-url: 'busca_cidades_por_estado.php',
-type: 'GET',
-dataType: 'json',
-data: { id_estado :  $('#select_estado').val() },
-success: function(response) {
-incluir_options_select_cidades( response );
-}
+    url: 'busca_cidades_por_estado.php',
+    type: 'GET',
+    dataType: 'json',
+    data: { id_estado :  $('#select_estado').val() },
+    success: function(response) {
+        incluir_options_select_cidades( response );
+    }
 });
 ```
 
@@ -53,7 +53,7 @@ add_action(  'wp_ajax_busca_cidade_por_estado', 'ajax_busca_cidade_post_estado'
 add_action(  'wp_ajax_nopriv_busca_cidade_por_estado', 'ajax_busca_cidade_post_estado' );
 
 function ajax_busca_cidade_post_estado() {
-//seu código para realizar a busca.
+    //seu código para realizar a busca.
 }
 ?>
 ```
@@ -69,13 +69,13 @@ Em nosso javascript teremos uma pequena alteração:
 //vamos assumir que estamos usando jQuery.
 
 $.ajax({
-url: 'http://meusitewordpress.com/wp-admin/admin-ajax.php',
-type: 'GET',
-dataType: 'json',
-data: { action: 'busca_cidade_por_estado', id_estado :  $('#select_estado').val() },
-success: function(response) {
-incluir_options_select_cidades( response );
-}
+    url: 'http://meusitewordpress.com/wp-admin/admin-ajax.php',
+    type: 'GET',
+    dataType: 'json',
+    data: { action: 'busca_cidade_por_estado', id_estado :  $('#select_estado').val() },
+    success: function(response) {
+        incluir_options_select_cidades( response );
+    }
 });
 ```
 
