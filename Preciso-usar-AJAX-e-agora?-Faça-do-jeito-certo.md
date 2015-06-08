@@ -14,7 +14,7 @@ echo json_encode( busca_cidade( $id_estado ) );
 ?>
 ```
 
-Acima temos um exemplo em php para fazer a tarefa do servidor, a função **busca_cidade** retornará todas as cidades do estado passado como parâmetro. Lembrando que é uma boa pratica sempre validar os valores recebidos do cliente para evitar ataques, como é apenas um exemplo não entraremos em detalhes de segurança aqui.
+Acima temos um exemplo em PHP para fazer a tarefa do servidor, a função **busca_cidade** retornará todas as cidades do estado passado como parâmetro. Lembrando que é uma boa pratica sempre validar os valores recebidos do cliente para evitar ataques, como é apenas um exemplo não entraremos em detalhes de segurança aqui.
 
 E como seria o nosso exemplo em javascript? Confira abaixo:
 
